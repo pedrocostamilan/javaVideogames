@@ -1,0 +1,31 @@
+id,nome,plataforma,preco
+1,The Witcher 3,PC,129.90
+2,God of War,PS4,99.00
+3,Elden Ring,Xbox Series,249.90
+4,Zelda: Tears of the Kingdom,Nintendo Switch,349.00
+5,Minecraft,PC,149.00
+6,GTA V,PS5,199.90
+7,Cyberpunk 2077,PC,199.90
+8,Red Dead Redemption 2,Xbox One,179.90
+9,Hollow Knight,PC,46.99
+10,Skyrim,PS4,119.00
+11,Forza Horizon 5,Xbox Series,249.00
+12,Super Mario Odyssey,Nintendo Switch,299.00
+13,Resident Evil 4 Remake,PS5,279.90
+14,Hades,PC,73.49
+15,FIFA 24,PS4,350.00
+16,Gran Turismo 7,PS5,349.90
+17,Halo Infinite,Xbox Series,249.00
+18,Donkey Kong Country,Super Nintendo
+19,Sonic Frontiers,PS4,199.00
+20,Pac-Man,Arcade,10.00
+21,Tetris,GameBoy,15.00
+22,Street Fighter 6,PC,249.00
+23,Mortal Kombat 1,PS5,299.90
+24,Chrono Trigger
+25,Final Fantasy VII Rebirth,PS5,349.90
+26,Dark Souls 3,PC,ERRO_DE_PRECO
+27,Bloodborne,PS4,79.90
+28,Doom Eternal,Xbox One,149.00
+TEXTO_NO_ID,Fallout 4,PC,79.90
+30
